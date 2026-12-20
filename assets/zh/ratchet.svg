@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 615 188" width="615" height="188" role="img">
+<title>RATCHET · ISSRE 2024 · 检索已有补丁能否帮助修复新的程序缺陷？</title>
+<style>
+text{font-family:system-ui, -apple-system, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace} .bold{letter-spacing:-1px}
+
+.compact{display:none}@media(max-width:255px){.wide{display:none}.compact{display:inline}}
+</style>
+<rect x="0" y="0" width="603" height="176" rx="22" fill="#f6eddb" /><path d="M551 47l18 -18m-16 0h16v16" fill="none" stroke="#102b33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g class="wide"><text x="30" y="47" font-size="22" font-weight="600" fill="#102b33" >ISSRE 2024  /  RATCHET</text><text x="30" y="102" font-size="32" font-weight="660" fill="#102b33" class="bold">检索已有补丁能否帮助</text><text x="30" y="141" font-size="32" font-weight="660" fill="#102b33" class="bold">修复新的程序缺陷？</text></g><g class="compact"><text x="34" y="61" font-size="35" font-weight="500" fill="#102b33" >ISSRE 2024</text><text x="32" y="133" font-size="52" font-weight="680" fill="#102b33" class="bold">RATCHET</text></g>
+</svg>
