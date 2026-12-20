@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 615 238" width="615" height="238" role="img">
+<title>Neuron Path Coverage · Added an MNIST example to reproduce the NPC study.</title>
+<style>
+text{font-family:system-ui, -apple-system, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace} .bold{letter-spacing:-1px}
+
+.compact{display:none}@media(max-width:265px){.wide{display:none}.compact{display:inline}}
+</style>
+<rect x="0" y="0" width="603" height="226" rx="23" fill="#333650" /><path d="M551 50l18 -18m-16 0h16v16" fill="none" stroke="#f5fbfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g class="wide"><text x="31" y="50" font-size="22" font-weight="550" fill="#d6d3fa" class="mono">ltl7155  /  PR #1</text><text x="29" y="110" font-size="39" font-weight="670" fill="#f5fbfa" class="bold">Neuron Path Coverage</text><text x="30" y="159" font-size="28" font-weight="450" fill="#f5fbfa" >Added an MNIST example to</text><text x="30" y="194" font-size="28" font-weight="450" fill="#f5fbfa" >reproduce the NPC study.</text></g><g class="compact"><text x="32" y="92" font-size="52" font-weight="650" fill="#f5fbfa" >NPC</text><text x="34" y="166" font-size="39" font-weight="550" fill="#d6d3fa" >MNIST example</text></g>
+</svg>

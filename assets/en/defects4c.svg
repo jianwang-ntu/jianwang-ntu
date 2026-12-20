@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1230 286" width="1230" height="286" role="img">
+<title>Defects4C · 248 buggy functions and 102 vulnerable functions, each with tests.</title>
+<style>
+text{font-family:system-ui, -apple-system, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace} .bold{letter-spacing:-1px}
+
+.compact{display:none}@media(max-width:530px){.wide{display:none}.compact{display:inline}}
+</style>
+<rect x="0" y="0" width="1218" height="274" rx="26" fill="#ffda83" /><path d="M1158 54l18 -18m-16 0h16v16" fill="none" stroke="#102b33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g class="wide"><text x="38" y="56" font-size="23" font-weight="550" fill="#102b33" class="mono">defects4c / defects4c</text><text x="34" y="150" font-size="73" font-weight="730" fill="#102b33" letter-spacing="-3">Defects4C</text><text x="38" y="214" font-size="29" font-weight="540" fill="#102b33" >A C/C++ repair benchmark with tests</text><path d="M620 73V218M895 73V218" fill="none" stroke="#102b33" opacity=".24" stroke-width="2"/><text x="756" y="150" font-size="79" font-weight="650" fill="#102b33" text-anchor="middle" letter-spacing="-3">248</text><text x="756" y="210" font-size="23" font-weight="600" fill="#102b33" text-anchor="middle">buggy functions</text><text x="1031" y="150" font-size="79" font-weight="650" fill="#102b33" text-anchor="middle" letter-spacing="-3">102</text><text x="1031" y="210" font-size="23" font-weight="600" fill="#102b33" text-anchor="middle">vulnerable functions</text></g><g class="compact"><text x="44" y="119" font-size="87" font-weight="720" fill="#102b33" >Defects4C</text><text x="48" y="206" font-size="47" font-weight="520" fill="#102b33" >C/C++ repair benchmark</text></g>
+</svg>

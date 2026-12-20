@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 363" width="410" height="363" role="img">
+<title>程序修复 · 面对陌生项目，模型能否修复程序缺陷？</title>
+<style>
+text{font-family:system-ui, -apple-system, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace} .bold{letter-spacing:-1px}
+@media (prefers-reduced-motion:no-preference){.flow{animation:trace 1.6s linear infinite}@keyframes trace{to{stroke-dashoffset:-24}}
+.ring{animation:pulse 3s ease-in-out infinite}@keyframes pulse{50%{opacity:.15}}}
+.compact{display:none}@media(max-width:195px){.wide{display:none}.compact{display:inline}}
+</style>
+<rect x="0" y="0" width="398" height="351" rx="24" fill="#d6d3fa" /><circle cx="42" cy="41" r="20" fill="#102b33" /><text x="42" y="48" font-size="18" font-weight="650" fill="#f5fbfa" text-anchor="middle" class="mono">02</text><path d="M348 50l18 -18m-16 0h16v16" fill="none" stroke="#102b33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="43" y="66" width="220" height="108" rx="11" fill="#37375a" /><text x="63" y="109" font-size="27" font-weight="600" fill="#ffd3c6" class="mono">−  i &lt;= n</text><text x="63" y="151" font-size="27" font-weight="600" fill="#a9f2d9" class="mono">+  i &lt;  n</text><path d="M263 120h36" fill="none" stroke="#102b33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7" class="flow"/><circle cx="330" cy="120" r="32" fill="#102b33" /><path d="M315 120l11 11 18-22" fill="none" stroke="#96ebdf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g class="wide"><text x="27" y="247" font-size="35" font-weight="690" fill="#102b33" class="bold">程序修复</text><text x="27" y="288" font-size="25" font-weight="500" fill="#102b33" >面对陌生项目，模型</text><text x="27" y="320" font-size="25" font-weight="500" fill="#102b33" >能否修复程序缺陷？</text></g><g class="compact"><text x="34" y="289" font-size="57" font-weight="670" fill="#102b33" class="bold">程序修复</text></g>
+</svg>
